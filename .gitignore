@@ -1,0 +1,12 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+# private Angaben und Signaturschlüssel – nie veröffentlichen
+private-flavor.properties
+Signaturschluessel/
+*.jks
+*.keystore

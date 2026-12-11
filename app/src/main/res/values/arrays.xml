@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="lang_names"><item>Deutsch</item><item>Französisch</item><item>Luxemburgisch</item><item>Englisch</item><item>Italienisch</item><item>Spanisch</item><item>Portugiesisch</item><item>Niederländisch</item><item>Latein</item><item>Deutsch (Fraktur)</item></string-array>
+    <string-array name="mode_names"><item>Automatisch (empfohlen): altes OCR entfernen, echten Text behalten</item><item>Vorhandenen Text immer ersetzen (Seiten werden als Bild neu aufgebaut)</item></string-array>
+    <string-array name="dpi_names"><item>Automatisch (300–450 dpi je nach Quelle)</item><item>300 dpi</item><item>400 dpi</item><item>500 dpi</item></string-array>
+    <string-array name="lang_codes" translatable="false"><item>deu</item><item>fra</item><item>ltz</item><item>eng</item><item>ita</item><item>spa</item><item>por</item><item>nld</item><item>lat</item><item>deu_latf</item></string-array>
+    <string-array name="mode_codes" translatable="false"><item>auto</item><item>force</item></string-array>
+    <string-array name="dpi_codes" translatable="false"><item>0</item><item>300</item><item>400</item><item>500</item></string-array>
+    <string-array name="worker_names" translatable="false"><item>1</item><item>2</item><item>3</item><item>4</item><item>5</item><item>6</item><item>8</item></string-array>
+</resources>

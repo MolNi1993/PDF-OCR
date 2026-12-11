@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Sprache der Oberfläche: Liste standardmäßig eingeklappt (Einträge werden im Code ein-/ausgeblendet) -->
+    <PreferenceCategory
+        app:key="cat_ui_lang"
+        app:title="@string/pref_cat_ui_lang"
+        app:iconSpaceReserved="false">
+        <Preference
+            app:singleLineTitle="false"
+            app:key="ui_lang_header"
+            app:title="@string/pref_cat_ui_lang"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:singleLineTitle="false"
+            app:key="ui_lang_de"
+            app:title="Deutsch"
+            app:isPreferenceVisible="false"
+            app:persistent="false"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:singleLineTitle="false"
+            app:key="ui_lang_en"
+            app:title="English"
+            app:isPreferenceVisible="false"
+            app:persistent="false"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:singleLineTitle="false"
+            app:key="ui_lang_fr"
+            app:title="Français"
+            app:isPreferenceVisible="false"
+            app:persistent="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_output" app:iconSpaceReserved="false">
+        <Preference
+            app:singleLineTitle="false"
+            app:key="output_folder"
+            app:title="@string/pref_output_folder"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:singleLineTitle="false"
+            app:key="output_folder_reset"
+            app:title="@string/pref_output_reset"
+            app:summary="@string/pref_output_reset_sum"
+            app:iconSpaceReserved="false" />
+        <EditTextPreference
+            app:singleLineTitle="false"
+            app:key="suffix"
+            app:title="@string/pref_suffix"
+            app:defaultValue="_OCR"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:singleLineTitle="false"
+            app:key="overwrite"
+            app:title="@string/pref_overwrite"
+            app:summaryOn="@string/pref_overwrite_on"
+            app:summaryOff="@string/pref_overwrite_off"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_ocr" app:iconSpaceReserved="false">
+        <!-- Standardwerte der OCR-Sprachen setzt die App beim ersten Start (Prefs.ensureOcrDefaults) -->
+        <ListPreference
+            app:singleLineTitle="false"
+            app:key="primary_lang"
+            app:title="@string/pref_primary_lang"
+            app:entries="@array/lang_names"
+            app:entryValues="@array/lang_codes"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <MultiSelectListPreference
+            app:singleLineTitle="false"
+            app:key="languages"
+            app:title="@string/pref_languages"
+            app:entries="@array/lang_names"
+            app:entryValues="@array/lang_codes"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:singleLineTitle="false"
+            app:key="text_mode"
+            app:title="@string/pref_text_mode"
+            app:entries="@array/mode_names"
+            app:entryValues="@array/mode_codes"
+            app:defaultValue="auto"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:singleLineTitle="false"
+            app:key="dpi"
+            app:title="@string/pref_dpi"
+            app:entries="@array/dpi_names"
+            app:entryValues="@array/dpi_codes"
+            app:defaultValue="0"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:singleLineTitle="false"
+            app:key="thorough"
+            app:title="@string/pref_thorough"
+            app:summary="@string/pref_thorough_sum"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:singleLineTitle="false"
+            app:key="workers"
+            app:title="@string/pref_workers"
+            app:entries="@array/worker_names"
+            app:entryValues="@array/worker_names"
+            app:defaultValue="4"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:singleLineTitle="false"
+            app:key="normalize_pages"
+            app:title="@string/pref_normalize"
+            app:summary="@string/pref_normalize_sum"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:singleLineTitle="false"
+            app:key="tagging"
+            app:title="@string/pref_tagging"
+            app:summary="@string/pref_tagging_sum"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_input" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:singleLineTitle="false"
+            app:key="subfolders"
+            app:title="@string/pref_subfolders"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_log" app:iconSpaceReserved="false">
+        <Preference
+            app:singleLineTitle="false"
+            app:key="log_status"
+            app:title="@string/pref_log_status"
+            app:selectable="false"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:singleLineTitle="false"
+            app:key="log_now"
+            app:title="@string/pref_log_now"
+            app:summary="@string/pref_log_now_sum"
+            app:persistent="false"
+            app:iconSpaceReserved="false" />
+        <EditTextPreference
+            app:singleLineTitle="false"
+            app:key="log_minutes"
+            app:title="@string/pref_log_minutes"
+            app:dialogMessage="@string/pref_log_minutes_hint"
+            app:defaultValue="1"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:singleLineTitle="false"
+            app:key="log_forever"
+            app:title="@string/pref_log_forever"
+            app:summary="@string/pref_log_forever_sum"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:singleLineTitle="false"
+            app:key="log_open"
+            app:title="@string/pref_log_open"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_info" app:iconSpaceReserved="false">
+        <Preference
+            app:singleLineTitle="false"
+            app:key="about"
+            app:title="@string/app_name"
+            app:selectable="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PdfOcr" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#33449A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DDE1FF</item>
+        <item name="colorOnPrimaryContainer">#0A1450</item>
+        <item name="colorSecondary">#0E7C7B</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#C8F0EE</item>
+        <item name="colorOnSecondaryContainer">#002020</item>
+        <item name="colorTertiary">#8A5A00</item>
+        <item name="colorTertiaryContainer">#FFDDA6</item>
+        <item name="android:colorBackground">#F6F7FC</item>
+        <item name="colorSurface">#F6F7FC</item>
+        <item name="colorSurfaceContainerLow">#FFFFFF</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+    </style>
+</resources>

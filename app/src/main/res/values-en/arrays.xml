@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="lang_names"><item>German</item><item>French</item><item>Luxembourgish</item><item>English</item><item>Italian</item><item>Spanish</item><item>Portuguese</item><item>Dutch</item><item>Latin</item><item>German (Fraktur)</item></string-array>
+    <string-array name="mode_names"><item>Automatic (recommended): remove old OCR, keep real text</item><item>Always replace existing text (pages are rebuilt as images)</item></string-array>
+    <string-array name="dpi_names"><item>Automatic (300–450 dpi depending on the source)</item><item>300 dpi</item><item>400 dpi</item><item>500 dpi</item></string-array>
+</resources>
